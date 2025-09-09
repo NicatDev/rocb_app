@@ -1,0 +1,14 @@
+.icon {
+    color: #0082c8;
+    stroke-width: 1px;
+    font-size: 20px;
+}
+
+.span {
+    color: #0082c8;
+    font-size: 14px;
+}
+
+.likeButton{
+    cursor: pointer;
+}

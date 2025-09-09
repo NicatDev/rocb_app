@@ -1,0 +1,166 @@
+canvas {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 24px;
+    margin-bottom: 18px
+}
+
+.admin_dashboard {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.upper_content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.barchart {
+    width: 60%;
+}
+
+.functional_cards {
+    display: flex;
+    width: 40%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.functional_cards > a {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    gap: 20px;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.05);
+}
+
+.functional_cards img {
+    width: 38px;
+}
+
+.new_posts, .previous_posts {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.newposts_header {
+    display: flex;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.newposts_header p {
+    color: #878588;
+}
+
+.header_left > p:first-child {
+    font-weight: 700;
+}
+
+.header_left {
+    display: flex;
+    gap: 25px;
+}
+
+.header_right {
+    display: flex;
+    gap: 120px;
+}
+
+.view_more {
+    margin-top: 20px;
+}
+
+@media (max-width: 776px) {
+    .upper_content {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .barchart {
+        width: 100%;
+    }
+
+    .functional_cards {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .functional_cards img {
+        width: 28px;
+    }
+}
+
+@media (max-width: 588px) {
+    .admin_dashboard {
+        margin-bottom: 70px;
+    }
+}
+
+@media (max-width: 564px) {
+    h2 {
+        padding: 0 10px;
+    }
+
+    .upper_content {
+        padding: 0 10px;
+    }
+
+    .functional_cards {
+        gap: 10px;
+    }
+
+    .functional_cards p {
+        font-size: 14px;
+    }
+
+    .functional_cards > a {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .functional_cards img {
+        width: 24px;
+    }
+}
+
+@media (max-width: 452px) {
+    canvas {
+        padding: 10px;
+    }
+
+    .upper_content {
+        padding: 0;
+        gap: 10px;
+    }
+
+    .functional_cards {
+        flex-direction: column;
+    }
+
+    .functional_cards > a {
+        width: 100%;
+    }
+
+    .new_posts, .previous_posts {
+        gap: 15px;
+    }
+}

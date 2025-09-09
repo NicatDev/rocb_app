@@ -1,0 +1,118 @@
+.component {
+  display: flex;
+  height: 105px;
+  width: 100%;
+  .content {
+    background-color: #fff;
+    border-radius: 33px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 16px 18px 16px 18px;
+    .left_side {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      .id {
+        color: #adabae;
+        font-size: 14px;
+        font-weight: 400;
+      }
+      .post {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        .post_img {
+          width: 46px;
+          height: 46px;
+          flex-shrink: 0;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+        .post_content {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          max-width: 400px;
+        }
+        h5 {
+          color: #2d282c;
+          font-size: 14px;
+          font-weight: 400;
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        p {
+          color: #878588;
+          font-size: 14px;
+          font-weight: 400;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          max-height: 3em;
+          line-height: 1.5em;
+        }
+      }
+    }
+    .right_side {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      .time {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        h5 {
+          font-size: 14px;
+          font-weight: 400;
+          color: #4c4b51;
+        }
+        p {
+          font-size: 14px;
+          font-weight: 400;
+          color: #878588;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+    }
+  }
+  .check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 20px;
+    div {
+      cursor: pointer;
+    }
+    img {
+      height: 40px;
+      width: 40px;
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .check{
+    margin-left: 10px !important;
+  }
+  .check img{
+    height: 30px !important;
+  }
+  .right_side{
+gap: 16px !important;
+  }
+  .content{
+    gap: 20px !important;
+  }
+}

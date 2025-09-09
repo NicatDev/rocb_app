@@ -1,0 +1,98 @@
+.people_onsite_item {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;  
+  overflow: hidden;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out forwards;
+  .up_side {
+    display: flex;
+    align-items: center;
+    padding-bottom: 12px;
+    gap: 10px;
+    border-bottom: 1px solid #acacac;
+    .image {
+      img {
+        width: 48px;
+        border-radius: 100%;
+      }
+    }
+    .up_side_content {
+      h3 {
+        display: -webkit-box;
+        font-weight: 600;
+        font-size: 16px;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      p {
+        display: -webkit-box;
+        font-weight: 400;
+        font-size: 14px;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+  .bottom_side {
+    padding-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: flex-end;
+    .delete_btn {
+      transition: all ease 0.2s;
+      background-color: #d77976;
+      border: 1px solid #d77976;
+      outline: none;
+      color: #fff;
+      font-size: 16px;
+      padding: 4px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      &:hover {
+        border: 1px solid #d77976;
+        background-color: #fff;
+        color: #d77976;
+      }
+    }
+    .edit_btn {
+      transition: all ease 0.2s;
+      background-color: #0082c8ae;
+      border: 1px solid #0082c8ae;
+      color: #fff;
+      font-size: 16px;
+      padding: 4px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      &:hover {
+        background-color: #fff;
+        color: #0082c8ae;
+      }
+    }
+  }
+}
+@media screen and (max-width:588px){
+  .delete_btn{
+padding: 8px 12px !important;
+  }
+  .edit_btn{
+    padding: 8px 12px !important;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

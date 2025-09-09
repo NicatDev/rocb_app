@@ -1,0 +1,177 @@
+.sidebar_container {
+<<<<<<< HEAD
+  margin-bottom: 50px;
+  overflow-y: hidden;
+  width: 250px;
+  background-color: #fcfdfd;
+  height: 70vh;
+
+  border-radius: 33px;
+  padding: 20px 0px;
+  .sidebar_header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f4f4f4;
+    p {
+      font-weight: 700;
+      font-size: 14px;
+      color: #181818;
+      margin-left: 15px;
+    }
+  }
+  .sidebar_body {
+    height: 100%;
+    overflow-y: auto;
+    .sidebar_message {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: 15px;
+      .sidebar_user_img {
+        position: relative;
+        img {
+          width: 40px;
+          object-fit: cover;
+        }
+      }
+      .sidebar_user_content {
+        .sidebar_user_name {
+          font-weight: 700;
+          font-size: 16px;
+          color: #181818;
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .sidebar_message_content {
+          font-size: 12px;
+          color: rgba(24, 24, 24, 0.5);
+          font-weight: 400;
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+    }
+  }
+}
+.sidebar_message_border {
+  border-bottom: 1px solid #f4f4f4;
+  padding: 10px 10px 10px 0px ;
+  
+  cursor: pointer;
+display: flex;
+align-items: center;
+  &:hover {
+    background-color: rgba(128, 128, 128, 0.166);
+  }
+}
+.on_user {
+  opacity: 0.6;
+}
+.on_user_sign {
+  background-color: rgba(2, 117, 177);
+  width: 8px;
+  height: 50px;
+  border-radius: 33px;
+}
+.active {
+  position: absolute;
+  left: 75%;
+  top: 75%;
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(180deg, #02b033 0%, #08a534 100%);
+  border-radius: 100%;
+}
+=======
+    margin-bottom: 50px;
+    overflow-y: hidden;
+    width: 250px;
+    background-color: #fcfdfd;
+    height: 70vh;
+  
+    border-radius: 33px;
+    padding: 20px 0px;
+    .sidebar_header {
+      padding-bottom: 10px;
+      border-bottom: 1px solid #f4f4f4;
+      p {
+        font-weight: 700;
+        font-size: 14px;
+        color: #181818;
+        margin-left: 15px;
+      }
+    }
+    .sidebar_body {
+      height: 100%;
+      overflow-y: auto;
+      .sidebar_message {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-left: 15px;
+        .sidebar_user_img {
+          position: relative;
+          img {
+            width: 40px;
+            object-fit: cover;
+          }
+        }
+        .sidebar_user_content {
+          .sidebar_user_name {
+            font-weight: 700;
+            font-size: 16px;
+            color: #181818;
+            display: -webkit-box;
+            -webkit-line-clamp: 1;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+          .sidebar_message_content {
+            font-size: 12px;
+            color: rgba(24, 24, 24, 0.5);
+            font-weight: 400;
+            display: -webkit-box;
+            -webkit-line-clamp: 1;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+        }
+      }
+    }
+  }
+  .sidebar_message_border {
+    border-bottom: 1px solid #f4f4f4;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    &:hover {
+      background-color: rgba(128, 128, 128, 0.166);
+    }
+  }
+  .on_user {
+    opacity: 0.6;
+  }
+  .on_user_sign {
+    background-color: rgba(2, 117, 177);
+    width: 8px;
+    height: 50px;
+    border-radius: 33px;
+  }
+  .active {
+    position: absolute;
+    left: 75%;
+    top: 75%;
+    width: 8px;
+    height: 8px;
+    background: linear-gradient(180deg, #02b033 0%, #08a534 100%);
+    border-radius: 100%;
+  }
+>>>>>>> origin/ali

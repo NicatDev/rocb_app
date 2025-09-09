@@ -1,0 +1,52 @@
+.onsite_people_page {
+    background-color: #fff;
+    border-radius: 33px;
+    border: 1px solid var(--Stroke-Color, #EFF0F6);
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+
+    .onsite_main {
+
+
+        .main_user {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .onsite_user {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+                .onsite_img {
+                    border-radius: 99px;
+                    border: 2px solid #0082C8;
+                    width: 159px;
+                    height: 159px;
+                    flex-shrink: 0;
+                    overflow: hidden;
+
+                    .img_inner {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+            }
+        }
+
+        .onsite_info {
+            color: #292929;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 20px;
+            letter-spacing: -0.288px;
+            padding: 20px;
+
+            .onsite_occup {
+                margin-bottom: 10px;
+            }
+        }
+    }
+}

@@ -1,0 +1,130 @@
+.login {
+  display: flex;
+  height: 100svh;
+  .left_side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    .left_side_container {
+      width: 50%;
+      .left_side_head {
+        margin-bottom: 28px;
+        p {
+          font-weight: 600;
+          font-size: 28px;
+          color: #0082c8;
+        }
+      }
+
+      .left_side_form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        .input_content {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          label {
+            font-weight: 400;
+            font-size: 16px;
+            color: rgba(45, 40, 44, 1);
+          }
+          input {
+            outline: none;
+            border: none;
+            border-radius: 7px;
+            padding: 10px 6px;
+            color: rgba(0, 0, 0, 0.7);
+            &::placeholder {
+              font-size: 14px;
+            }
+          }
+        }
+        .button_container {
+          display: flex;
+          justify-content: flex-start;
+          button {
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            background-color: #0082c8;
+            border: none;
+            padding: 8px 10px;
+            border-radius: 7px;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+  .right_side {
+    background-color: #fff;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    img {
+      width: 45%;
+    }
+  }
+}
+@media screen and (max-width: 1185px) {
+  .left_side_container {
+    width: 65% !important;
+  }
+  .right_side {
+    img {
+      width: 55% !important;
+    }
+  }
+}
+@media screen and (max-width: 914px) {
+  .left_side_container {
+    width: 75% !important;
+  }
+}
+@media screen and (max-width: 786px) {
+  .login {
+    flex-direction: column-reverse;
+  }
+  .left_side_head {
+    p {
+      text-align: center !important;
+    }
+  }
+  .left_side {
+    align-items: flex-start !important;
+  }
+  .left_side_container {
+    width: 55% !important;
+  }
+  .right_side {
+    background-color: #efefef !important;
+
+    img {
+      width: 30% !important;
+    }
+  }
+}
+@media screen and (max-width: 600px) {
+  .left_side_container {
+    width: 65% !important;
+  }
+  .button_container {
+    button {
+      width: 100%;
+    }
+  }
+}
+@media screen and (max-width: 458px) {
+  .right_side {
+    img {
+      width: 40% !important;
+    }
+  }
+  .left_side_container {
+    width: 85% !important;
+  }
+}

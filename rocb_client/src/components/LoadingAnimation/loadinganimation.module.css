@@ -1,0 +1,42 @@
+.skeleton_item {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.skeleton_left {
+    display: flex;
+    width: 100%;
+}
+
+.skeleton_profilePic {
+    width: 40px;
+    height: 40px;
+    background: #e0e0e0;
+    border-radius: 50%;
+    margin-right: 16px;
+    position: relative;
+}
+
+.skeleton_text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.skeleton_line {
+    width: 20%;
+    height: 10px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    position: relative;
+}
+
+.skeleton_line:nth-child(2) {
+    width: 100%;
+}

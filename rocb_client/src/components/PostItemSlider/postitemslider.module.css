@@ -1,0 +1,59 @@
+.slide_item {
+    position: relative;
+    height: 350px;
+    width: 100% !important;
+}
+
+.slide_item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.swiper {
+    width: 100%;
+}
+
+.swiper-slide {
+    width: 100% !important;
+}
+
+.slider_container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    background-color: #AAA;
+    border-radius: 10px;
+}
+
+.slider_container video,
+.slider_container iframe {
+    border-radius: 10px;
+}
+
+.doc_viewer #header-bar {
+    display: none;
+}
+
+.add_post_docx {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    justify-content: center;
+
+    img {
+        height: 30px;
+    }
+    p{
+        font-size: 12px;
+    }
+}
+
+.docx_container{
+    background-color: #fff;
+    height: 100px;
+    width: 50%;
+    border-radius: 10px;
+    margin: auto;
+}
